@@ -1,3 +1,7 @@
+# The website is down
+* Given you are logged into the bluemix console:
+* Scroll down to the "containers" section and if the "status" says "stopped" then click on it. Once the page has loaded, click on the top container within the "containers in this group" section. At the top right, you should see a "restart" button.
+
 # The raspberry pi isn't updating the website.
 * It's lost internet connection.
  *  Plug it into a TV using HDMI, and attempt to open the internet browser - probably you'll have to re-enter the password. This may cause it to upload a picture of something other than the plant to the website:

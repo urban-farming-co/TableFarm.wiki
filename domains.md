@@ -1,0 +1,14 @@
+/urbanfarming
+/urbanfarming/data'
+'/urbanfarming/chart'
+/urbanfarming/pimg
+/urbanfarming/img
+/urbanfarming/processImage
+/urbanfarming/slides
+/urbanfarming/viewcontent
+/urbanfarming/view
+/urbanfarming/liveData
+/urbanfarming/game
+/urbanfarming/chart
+/urbanfarming/verifyemail
+/urbanfarming/verified

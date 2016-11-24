@@ -41,11 +41,10 @@ Purpose:  YMLP sends you here to verify your email.
 [YMLP sends you here once you've verified] (http://tablefarm.co.uk/urbanfarming/verified)  
 Purpose:  YMLP sends you here after you've verified you're email.  
   
-[For getting most recent data about a specific device] (http://tablefarm.co.uk/urbanfarming/api/getUserPlantDetails?u=1/)  
-  
+[For getting most recent data about a specific device] (http://tablefarm.co.uk/urbanfarming/api/getUserPlantDetails?u=1/)      
 Purpose:  Abertay to get the user plant details.  
-[register ] (http://tablefarm.co.uk/urbanfarming/register)  
   
+[register ] (http://tablefarm.co.uk/urbanfarming/register)  
 Purpose:  For making a PlayFab account. Abertay guys need to make a wrapper and swap out the actual PlayFab endpoint for theirs. This is one way of having a consistent account. IE. a user makes an account on the app and they can also log in on the website.    
   
 [login ] (http://tablefarm.co.uk/urbanfarming/login)  

@@ -1,20 +1,20 @@
-[home] (tablefarm.co.uk/urbanfarming)
-[data in] /urbanfarming/data'  
-[chart] '/urbanfarming/chart'  
-[most recent processed image] /urbanfarming/pimg  
-[an image - x to specify f to find an image] /urbanfarming/img  
-[for comparing actual image with processed image]/urbanfarming/processImage  
-[timelapse of all images ] /urbanfarming/slides  
-[pretty table] /urbanfarming/viewcontent  
-[ugly table] /urbanfarming/view  
-[the its alive table ] /urbanfarming/liveData  
-[zap game - easter egg? ] /urbanfarming/game  
-[environmental chart page] /urbanfarming/chart  
-[plant chart page] /urbanfarming/plantchart  
-[YMLP sends you here to verify your email] /urbanfarming/verifyemail  
-[YMLP sends you here once you've verified] /urbanfarming/verified  
-[For getting most recent data about a specific device] /urbanfarming/api/getUserPlantDetails?u=1/  
-[register ] /urbanfarming/register
-[login ] /urbanfarming/login
-[user dashboard ] /urbanfarming/userHome
+[home] (tablefarm.co.uk/urbanfarming)  
+[data in] (tablefarm.co.uk/urbanfarming/data)  
+[chart] (tablefarm.co.uk/urbanfarming/chart)  
+[most recent processed image] (tablefarm.co.uk/urbanfarming/pimg)  
+[an image - x to specify f to find an image] (tablefarm.co.uk/urbanfarming/img)  
+[for comparing actual image with processed image] (tablefarm.co.uk/urbanfarming/processImage)  
+[timelapse of all images ] (tablefarm.co.uk/urbanfarming/slides)  
+[pretty table] (tablefarm.co.uk/urbanfarming/viewcontent)  
+[ugly table] (tablefarm.co.uk/urbanfarming/view)  
+[the its alive table ] (tablefarm.co.uk/urbanfarming/liveData)  
+[zap game - easter egg? ] (tablefarm.co.uk/urbanfarming/game)  
+[environmental chart page] (tablefarm.co.uk/urbanfarming/chart)  
+[plant chart page] (tablefarm.co.uk/urbanfarming/plantchart)  
+[YMLP sends you here to verify your email] (tablefarm.co.uk/urbanfarming/verifyemail)  
+[YMLP sends you here once you've verified] (tablefarm.co.uk/urbanfarming/verified)  
+[For getting most recent data about a specific device] (tablefarm.co.uk/urbanfarming/api/getUserPlantDetails?u=1/)  
+[register ] (tablefarm.co.uk/urbanfarming/register)  
+[login ] (tablefarm.co.uk/urbanfarming/login)  
+[user dashboard ] (tablefarm.co.uk/urbanfarming/userHome)  
 

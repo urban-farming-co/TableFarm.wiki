@@ -12,3 +12,4 @@
 /urbanfarming/chart  
 /urbanfarming/verifyemail  
 /urbanfarming/verified  
+/urbanfarming/api/getUserPlantDetails?u=1/  

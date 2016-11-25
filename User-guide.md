@@ -33,3 +33,9 @@ Click on the "Follow"  button.
 
 
 
+# PlayFab  
+## Change the name of the plant on the homepage  
+Log into playfab. Go to "Content" then click on the "title data" tab. It takes a moment to load. Where the key is "plantname" enter a new name.
+
+## Look at users  
+Click on "Players" click on a player id (it's a random string).
